@@ -1,6 +1,3 @@
-Usage
-============
-
 After a successful installation, you can access to this URL:
 
 `http://{your-app-root}/command-scheduler/list`.
