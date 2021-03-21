@@ -1,7 +1,16 @@
-### EasyAdmin integration
+# EasyAdmin integration
 
 If you want to manage your scheduled commands via [EasyAdmin](https://github.com/EasyCorp/EasyAdminBundle) here is a configuration template that you can copy/paste and change to your needs.
- 
+
+## EasyAdmin v.3
+
+This Version uses .php-Files for configuration. 
+Copy the file "/ressoucres/docs/integration/easyadmin/ScheduledCommandCrudController.php" to the /Controller/ Folder of your EasyAdmin-Installation.
+
+
+## EasyAdmin v.2
+
+This Version uses .yaml-Files for configuration
 ```yaml
 easy_admin:
   entities:
