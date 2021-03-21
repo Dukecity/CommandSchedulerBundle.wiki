@@ -6,7 +6,7 @@ Installation
 Allow Flex to use contrib recipes and require the bundle :  
 ``` bash
 $ composer config extra.symfony.allow-contrib true
-$ composer require jmose/command-scheduler-bundle
+$ composer require dukecity/command-scheduler-bundle
 ```
 
 The recipe will enable the bundle and its routes, so you can go directly to the [configuration section](#2---set-up-configuration)
@@ -17,7 +17,7 @@ The recipe will enable the bundle and its routes, so you can go directly to the 
 
 Add the bundle and dependencies in  your `composer.json` : 
 ``` bash
-$ composer require jmose/command-scheduler-bundle
+$ composer require dukecity/command-scheduler-bundle
 ```
 
 If you don't have composer yet, please refer to [the official Composer website](http://getcomposer.org/).
@@ -26,7 +26,7 @@ If you don't have composer yet, please refer to [the official Composer website](
 *Note : use the last release, dev-master is not stable*
 
 
-Enable the bundle in the kernel:
+Enable the bundle in the kernel (schuld be handled for you by symfony):
 
 ``` php
 <?php
@@ -36,7 +36,7 @@ public function registerBundles()
 {
     $bundles = array(
         // ...
-        new JMose\CommandSchedulerBundle\JMoseCommandSchedulerBundle(),
+        new Dukecity\CommandSchedulerBundle\DukecityCommandSchedulerBundle(),
     );
 }
 ```
@@ -45,8 +45,8 @@ Now, you have to register the routes provided by the bundle :
 ```yaml
 # app/config/routing.yml
 
-jmose_command_scheduler:
-    resource: "@JMoseCommandSchedulerBundle/Resources/config/routing.yml"
+dukecity_command_scheduler:
+    resource: "@DukecityCommandSchedulerBundle/Resources/config/routing.php"
     prefix:   /
 ```
 
@@ -61,7 +61,7 @@ doctrine:
             default:
                 mappings:
                     YourBundle: ~
-                    JMoseCommandSchedulerBundle: ~
+                    DukecityCommandSchedulerBundle: ~
 ```
 
 If you wish to use default texts provided in this bundle, you have to make sure you have translator enabled in your config.
@@ -77,12 +77,13 @@ For more information about translations, check [Symfony documentation](http://sy
 
 Install bundle's assets :
 ``` bash
-$ php bin/console assets:install
+$ php bin/console assets:install --symlink --relative public
 ```
 
 ### 3 - Update the database 
 ``` bash
-$ php bin/console doctrine:schema:update --force
+$ php bin/console make:migration
+$ php bin/console doctrine:migrations:migrate
 ```
 
 In case you're using another doctrine manager
