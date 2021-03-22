@@ -96,5 +96,5 @@ Now, you can use the bundle and manage your scheduling here : **http://{your-app
 $ php bin/console scheduler:execute
 ```
 
-See the [Usage](#usage) section to have more information
+See the [Usage](https://github.com/Dukecity/CommandSchedulerBundle/wiki/Usage) section to have more information
 
