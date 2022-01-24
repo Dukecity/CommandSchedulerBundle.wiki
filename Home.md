@@ -1,8 +1,8 @@
 
-## [Install](https://github.com/Chris53897/CommandSchedulerBundle/wiki/install)
+## [Install](https://github.com/Dukecity/CommandSchedulerBundle/wiki/install)
 
-## [Usage](https://github.com/Chris53897/CommandSchedulerBundle/wiki/Usage)
+## [Usage](https://github.com/Dukecity/CommandSchedulerBundle/wiki/Usage)
 
-## [Configuration](https://github.com/Chris53897/CommandSchedulerBundle/wiki/Configuration)
+## [Configuration](https://github.com/Dukecity/CommandSchedulerBundle/wiki/Configuration)
 
-## [Integration (z.B. EasyAdmin)](https://github.com/Chris53897/CommandSchedulerBundle/wiki/Integrations)
+## [Integration (z.B. EasyAdmin)](https://github.com/Dukecity/CommandSchedulerBundle/wiki/Integrations)
